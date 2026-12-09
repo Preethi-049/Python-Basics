@@ -1,6 +1,6 @@
-## 👩‍💻 About Me
+ 👩‍💻 About Me
 
-Hi! I'm Preethi.
+ Hi! I'm Preethi.
 
 🎓 Artificial Intelligence & Data Science Student
 
